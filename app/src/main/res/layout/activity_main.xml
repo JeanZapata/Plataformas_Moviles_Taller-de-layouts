@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Título principal de la aplicación -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:text="ANDROID APP"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#3F51B5" />
+
+        <!-- 3 Íconos horizontales en un LinearLayout -->
+        <LinearLayout
+            android:id="@+id/iconContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/icon1"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:contentDescription="Icono Star"
+                android:src="@drawable/ic_star" />
+
+            <ImageView
+                android:id="@+id/icon2"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:contentDescription="Icono Person"
+                android:src="@drawable/ic_person" />
+
+            <ImageView
+                android:id="@+id/icon3"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:contentDescription="Icono Settings"
+                android:src="@drawable/ic_settings" />
+        </LinearLayout>
+
+        <!-- Botón de Navegación original a la ventana HOME -->
+        <Button
+            android:id="@+id/btnGoToHome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Navegar Ventana (HOME)"
+            android:backgroundTint="#3F51B5" />
+
+        <!-- Sección del Taller Práctico de Layouts -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="TALLER DE LAYOUTS EN ANDROID"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#757575" />
+
+        <Button
+            android:id="@+id/btnEj1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Ejercicio 1 — LinearLayout" />
+
+        <Button
+            android:id="@+id/btnEj2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Ejercicio 2 — RelativeLayout" />
+
+        <Button
+            android:id="@+id/btnEj3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Ejercicio 3 — ConstraintLayout" />
+
+        <Button
+            android:id="@+id/btnEj4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Ejercicio 4 — FrameLayout" />
+
+        <Button
+            android:id="@+id/btnEj5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Ejercicio 5 — GridLayout" />
+
+        <!-- Botones secundarios conservados de la versión anterior -->
+        <Button
+            android:id="@+id/btnOption2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Button 2" />
+
+        <Button
+            android:id="@+id/btnOption3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Button 3" />
+
+    </LinearLayout>
+
+</ScrollView>
